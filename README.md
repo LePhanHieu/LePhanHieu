@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/profile-motion.gif" width="100%" alt="Slowly flowing blue light waves on a dark background"/>
-</p>
-
 # Hi 👋, I'm Lê Phan Hiếu
 
 Final-year Information Technology student based in Long Xuyên, An Giang, Vietnam.
